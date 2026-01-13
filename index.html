@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Average Grade Checker</title>
+
+    <!-- PyScript CDN -->
+     <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css"/>
+     <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+</head>
+<body>
+    
+    <h1>Average Grade Checker</h1>
+
+    <label>Score 1:</label>
+    <input type="number" id="score1"><br><br>
+
+    <label>Score 2:</label>
+    <input type="number" id="score2"><br><br>
+
+    <button py-click="check_grade()">Check Result</button>
+
+    <h3>Average: <span id="average"></span></h3>
+    <h3>Result: <span id="result"></span></h3>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
